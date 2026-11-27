@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "giveawayholo",
+  "version": "1.0.0",
+  "name": "Giveaway Hologramm",
+  "environment": "*",
+  "entrypoints": { "main": ["de.giveawayholo.GiveawayMod"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "26.3", "java": ">=25", "fabric-api": "*" }
+}

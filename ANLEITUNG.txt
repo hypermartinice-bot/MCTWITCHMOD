@@ -1,0 +1,30 @@
+GIVEAWAY HOLOGRAMM - Fabric 26.3 (serverseitig)
+
+1) JAR BAUEN (kostenlos ueber GitHub)
+   - Auf github.com ein neues Repository anlegen.
+   - ZIP entpacken und den INHALT des Ordners "giveaway" hochladen.
+     Wichtig: auch den Ordner .github (ggf. versteckt). Falls er fehlt:
+     "Add file > Create new file", Name .github/workflows/build.yml,
+     Inhalt aus der Datei hineinkopieren.
+   - Tab "Actions" > "Mod bauen" > nach dem gruenen Haken unten
+     "giveawayholo-jar" herunterladen.
+   - Roter Haken? Fehlermeldung kopieren und mir schicken.
+
+2) INSTALLIEREN (auf dem Minecraft-SERVER)
+   - Fabric Loader 0.19.5, Fabric API fuer 26.3 und die JAR (die ohne
+     "-sources") in den mods-Ordner.
+   - Server starten. Die Datei config/giveawayholo.properties enthaelt
+     Port und Token. Token geheim halten (nicht im Stream zeigen).
+   - Port 8765 (TCP) beim Hoster bzw. in der Firewall freigeben.
+     Die Verbindung ist unverschluesselt (HTTP).
+
+3) BOT VERBINDEN
+   - Im neuen Bot-Ordner (v5) minecraft.json oeffnen, Server-IP und Token
+     eintragen, Bot neu starten. Alten Ordner "data" mit hinueberkopieren!
+
+4) IM SPIEL (nur Operatoren)
+   /twitchgiveaway       Hologramm 4 Bloecke vor dir aufstellen
+   /twitchgiveaway off   Hologramm entfernen (in dessen Naehe ausfuehren)
+
+TEST OHNE BOT (Linux/Mac):
+curl -X POST http://IP:8765/giveaway -H "X-Token: TOKEN" -d '{"active":true,"participants":["Anna","Ben"],"winner":"Ben"}'
